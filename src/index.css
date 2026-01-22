@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small extra styles */
+html, body, #root { height: 100%; }
+
+/* Smooth fade animation */
+.fade-in {
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Card glow */
+.card {
+    @apply bg-white/70 backdrop-blur-lg shadow-lg p-5 rounded-xl border border-gray-200;
+}
+
+/* Dark glass card */
+.card-dark {
+    @apply bg-gray-900/60 backdrop-blur-xl text-white shadow-xl rounded-xl p-5 border border-gray-700;
+}
+
+/* ---------------------------------------------------- */
+/*             PREMIUM CARD (Upgraded Dashboard UI)     */
+/* ---------------------------------------------------- */
+
+.premium-card {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.premium-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-2px);
+}
+
+/* ---------------------------------------------------- */
+/*     Header Gradient Line (New Premium Dashboard)     */
+/* ---------------------------------------------------- */
+.header-gradient-line {
+    height: 3px;
+    width: 80px;
+    margin-top: 6px;
+    border-radius: 9999px;
+    background: linear-gradient(to right, #fb923c, transparent);
+}
+
+/* Landing page micro-animations */
+@keyframes floaty {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+img.object-cover {
+    animation: floaty 6s ease-in-out infinite;
+}
+
+/* Active anchor underline */
+a[href^="#"]:hover { 
+    text-decoration: underline; 
+}
+
+/* Improve nav link spacing on mobile */
+@media (max-width: 768px) {
+    .bg-[#121212] nav { 
+        display: none; 
+    }
+}
+
+/* ----------------------------------------------------- */
+/*                 FIX INVISIBLE SELECT ISSUE            */
+/* ----------------------------------------------------- */
+select {
+    color: black !important;
+    background: white !important;
+}
+
+option {
+    color: black !important;
+    background: white !important;
+}
+
+
+/* ======================================= */
+/*            NEON DASHBOARD UI            */
+/* ======================================= */
+
+.glow-card {
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.14);
+    transition: 0.3s ease;
+}
+
+.glow-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.28);
+}
+
+/* Different neon shadows */
+.shadow-neon-blue { box-shadow: 0 0 15px #3b82f6; }
+.shadow-neon-emerald { box-shadow: 0 0 15px #34d399; }
+.shadow-neon-yellow { box-shadow: 0 0 15px #facc15; }
+.shadow-neon-rose { box-shadow: 0 0 15px #fb7185; }
+
+/* Premium neon card */
+.premium-neon-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 18px;
+    backdrop-filter: blur(20px);
+    transition: 0.3s ease;
+}
+
+.premium-neon-card:hover {
+    background: rgba(255,255,255,0.12);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.25);
+}
